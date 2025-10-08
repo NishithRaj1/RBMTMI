@@ -1,0 +1,40 @@
+Rathnakaram Nishith Bharadwaj Raju
+nishithraj.00@gmail.com | +91 9949159865 | Hyderabad
+
+AI/ML enthusiast and final-year B.Tech Computer Science student with hands-on experience in machine learning, deep learning, and energy optimization using AI models. Passionate about building real-world solutions using NLP, GenAI, and agentic AI architectures. Skilled in developing models, implementing metaheuristic optimization, and deploying interactive AI systems.
+
+EDUCATION
+B.Tech Computer Science Engineering
+GITAM (Deemed to be University), Hyderabad
+2021 - 2025
+CGPA: 6.7/10
+
+Intermediate (MPC)
+Sri Chaitanya Junior College, Hyderabad
+2019 - 2021
+94%
+
+SSC
+Keshava Reddy School, Manneguda
+2018 - 2019
+GPA: 10.0
+
+EXPERIENCE
+Final Year Project - Energy Optimization
+GITAM (Academic Project)
+2024 - 2025
+• Built forecasting models using LSTM and ARIMA.
+• Implemented scheduling with GA, Simulated Annealing, and Harmony Search.
+• Deployed prototype using Streamlit with manual and automated input capabilities.
+• Adapted model to changing weather, occupancy and energy tariff to achieve cost improvements without IoT sensors.
+
+SKILLS
+Python, SQL, TensorFlow, Scikit-learn, NumPy, Pandas, SciPy, Streamlit, LangChain, CrewAI, OpenAI API, Transformers, LSTM, ARIMA, Genetic Algorithm, Simulated Annealing, Harmony Search, Ensemble Learning, Reinforcement Learning, Git, Tableau, Matplotlib
+
+PROJECTS
+Optimizing Energy Costs in Smart Buildings using AI
+Intelligent energy optimization system that uses machine learning to predict energy consumption and optimize costs in smart buildings. The system combines LSTM and ARIMA models for forecasting with metaheuristic algorithms for scheduling optimization.
+
+CERTIFICATIONS
+Python Data Structures - Coursera
+Introduction to Java - Coursera
